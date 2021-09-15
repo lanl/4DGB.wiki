@@ -1,5 +1,5 @@
-Live versions
+Version 0.9.0 (Sept 15, 2021)
 
-- [Application Release v0.9.0](https://4dgb.lantern.camtauxe.com/compare.html?gtkproject=release.2021-09-15)
-- [Documentation for Release v0.9.0](https://github.com/lanl/4DGB/wiki/Documentation-v0.9)
-- [About Release v0.9.0](https://github.com/lanl/4DGB/wiki/About-v0.9)
+- [Application Release](https://4dgb.lantern.camtauxe.com/compare.html?gtkproject=release.2021-09-15)
+- [Documentation](https://github.com/lanl/4DGB/wiki/Documentation-v0.9)
+- [About Release](https://github.com/lanl/4DGB/wiki/About-v0.9)
