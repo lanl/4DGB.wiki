@@ -18,7 +18,7 @@
 ## Deliverables by the end of FY22
 
 * 4D Genome Browser command line tool supporting end-to-end workflow (hiC to viewer) on local files
-* Paper on 4D Genome Browser command line tool
+    * **[July 15]** Paper on 4D Genome Browser command line tool
 * Core technologies updated for human genome-sized dataset handling
     * Redesign of underlying database, server API
     * New 'Genome viewer' component to show high level, abstract view of the entire genome
